@@ -1,5 +1,7 @@
 # Heart Disease Risk Prediction
 
+**Live Demo:** [Click Here](https://chd-heart-risk-predictor.streamlit.app)
+
 Predicting a patient's 10-year risk of developing Coronary Heart Disease (CHD) using **Logistic Regression**, **Random Forest**, and **XGBoost** on 4,238 clinical records.
 
 ---
@@ -70,6 +72,11 @@ Logistic Regression won — while ensemble models achieved higher raw accuracy o
 ---
 
 ## Author
+
+## Live App
+Try the deployed web application here: [CHD Heart Risk Predictor](https://chd-heart-risk-predictor.streamlit.app)
+
+Built with Streamlit — enter patient clinical data and get an instant 10-year CHD risk prediction.
 
 **Vishnupriyan** — Data Science Student  
 [GitHub](https://github.com/vishnupriyan1809c)
